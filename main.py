@@ -27,6 +27,7 @@ def main():
         
         # instantiate the player
         player = Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
+        player.update(dt)
         player.draw(screen)
 
         # restrict refresh rate at 60fps
