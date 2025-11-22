@@ -21,3 +21,6 @@ Session.vim
 # OS / file manager cruft (in case)
 .DS_Store
 *.tmp
+
+# Logger
+game_state.jsonl
